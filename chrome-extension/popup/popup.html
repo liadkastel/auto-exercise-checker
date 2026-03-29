@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Exercise Checker</h1>
+
+    <!-- API Key Section -->
+    <section class="section">
+      <label for="api-key">Claude API Key</label>
+      <div class="api-key-row">
+        <input type="password" id="api-key" placeholder="sk-ant-...">
+        <button id="toggle-key" title="Show/Hide">👁</button>
+      </div>
+    </section>
+
+    <!-- Answer Key Section -->
+    <section class="section">
+      <label>Answer Key</label>
+      <div id="answer-rows"></div>
+      <button id="add-row" class="btn-secondary">+ Add Question</button>
+    </section>
+
+    <!-- Actions -->
+    <div class="actions">
+      <button id="save" class="btn-primary">Save</button>
+      <button id="clear" class="btn-secondary">Clear All</button>
+    </div>
+
+    <div id="status" class="status"></div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

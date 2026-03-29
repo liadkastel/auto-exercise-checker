@@ -1,0 +1,166 @@
+/* Floating check button */
+#aec-check-btn {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 99999;
+  padding: 12px 24px;
+  background: #6366f1;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.4);
+  transition: all 0.2s;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+#aec-check-btn:hover {
+  background: #4f46e5;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(99, 102, 241, 0.5);
+}
+
+#aec-check-btn:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Results panel */
+#aec-results-panel {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  z-index: 99999;
+  width: 380px;
+  max-height: 80vh;
+  overflow-y: auto;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 14px;
+  color: #1a1a1a;
+}
+
+#aec-results-panel .aec-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+#aec-results-panel .aec-header h2 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+#aec-results-panel .aec-close {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: #6b7280;
+  padding: 4px;
+  line-height: 1;
+}
+
+#aec-results-panel .aec-close:hover {
+  color: #1a1a1a;
+}
+
+/* Score summary */
+#aec-results-panel .aec-score {
+  padding: 16px 20px;
+  text-align: center;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+#aec-results-panel .aec-score-number {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+#aec-results-panel .aec-score-label {
+  font-size: 13px;
+  color: #6b7280;
+  margin-top: 2px;
+}
+
+.aec-score-good .aec-score-number {
+  color: #16a34a;
+}
+
+.aec-score-ok .aec-score-number {
+  color: #ca8a04;
+}
+
+.aec-score-bad .aec-score-number {
+  color: #dc2626;
+}
+
+/* Individual results */
+#aec-results-panel .aec-results-list {
+  padding: 8px 0;
+}
+
+.aec-result-item {
+  display: flex;
+  gap: 12px;
+  padding: 12px 20px;
+  border-bottom: 1px solid #f3f4f6;
+  align-items: flex-start;
+}
+
+.aec-result-item:last-child {
+  border-bottom: none;
+}
+
+.aec-result-icon {
+  font-size: 18px;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.aec-result-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.aec-result-question {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.aec-result-answers {
+  font-size: 13px;
+  color: #4b5563;
+  line-height: 1.5;
+}
+
+.aec-result-answers span {
+  display: block;
+}
+
+.aec-result-note {
+  font-size: 12px;
+  color: #9ca3af;
+  margin-top: 2px;
+  font-style: italic;
+}
+
+/* Error state */
+#aec-results-panel .aec-error {
+  padding: 20px;
+  color: #991b1b;
+  background: #fee2e2;
+  margin: 12px;
+  border-radius: 8px;
+  font-size: 13px;
+}
